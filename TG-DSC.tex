@@ -60,7 +60,40 @@
 	\item DTA - diferenční termická analýza - sledujeme rozdíl teplot mezi vzorkem a referencí během teplotního programu
 	\item DSC - diferenční skenovací kalorimetrie - měříme tepelný tok mezi vzorkem a referencí
 	\item STA - simultánní termická analýza
-	\item TMA - Termomechanická analýza - sledujeme deformace zatíženého vzorku během teplotního programu
+	\item TMA - termomechanická analýza - sledujeme deformace zatíženého vzorku během teplotního programu
+	\end{itemize}
+	\vfill
+}
+
+\subsection{Proč je termická analýza zajímavá pro restaurátory?}
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{itemize}
+		\item Historické malby a polychromie
+		\begin{itemize}
+			\item identifikace organických pojiv
+			\item sledování degradace laků a pryskyřic
+			\item posouzení vlivu stárnutí materiálů
+		\end{itemize}
+		\item Keramika a glazury
+		\begin{itemize}
+			\item charakterizace keramických hmot
+			\item identifikace technologických postupů výroby
+			\item studium složení a stability glazur
+		\end{itemize}
+		\item Malty, omítky a stavební materiály
+		\begin{itemize}
+			\item obsah vody
+			\item přítomnost uhličitanů
+			\item identifikace pojiv a příměsí
+		\end{itemize}
+		\item Kovy a korozní produkty
+		\begin{itemize}
+			\item studium oxidačních procesů
+			\item identifikace produktů koroze
+			\item hodnocení stability konzervovaných předmětů
+		\end{itemize}
 	\end{itemize}
 	\vfill
 }
@@ -70,15 +103,16 @@
 	\frametitle{}
 	\vfill
 	\begin{itemize}
-	\item Měříme změny hmotnosti vzorku při jeho plynulém ohřevu nebo ochlazování
-	\item Změny hmotnosti se vyjadřují jako závislost na teplotě nebo čase analýzy
-	\item  Během ohřevu může docházet k poklesu hmotnosti vzorku, z~důvodu uvolňování plynu, např. vody nebo oxidu uhličitého
-	\item Může také docházet ke zvyšování hmotnosti vzorku reakcí s~atmosférou - oxidace vzorku
-	\item TG křivky podávají informace o složení zkoumaného vzorku, jeho tepelné stálosti, teplotním rozkladu a také o produktech vznikajících při rozkladu
+	\item Měříme změny hmotnosti vzorku při jeho plynulém ohřevu nebo ochlazování.
+	\item Změny hmotnosti se vyjadřují jako závislost na teplotě nebo čase analýzy.
+	\item Výsledek měření výrazně závisí na použité atmosféře (vzduch, dusík, argon).
+	\item  Během ohřevu může docházet k poklesu hmotnosti vzorku, z~důvodu uvolňování plynu, např. vody nebo oxidu uhličitého.
+	\item Může také docházet ke zvyšování hmotnosti vzorku reakcí s~atmosférou - oxidace vzorku.
+	\item TG křivky podávají informace o složení zkoumaného vzorku, jeho tepelné stálosti, teplotním rozkladu a také o produktech vznikajících při rozkladu.
 	\item TG křivka ve svém průběhu obsahuje úseky vodorovné s osou x, tzv. prodlevy, a~zlomy.
 	\begin{itemize}
 		\item Prodlevy jsou úseky, kdy ještě nedošlo k žádné změně hmotnosti vzorku.
-		\item Zlomy naopak naznačují, že se analyzovaný vzorek začíná rozkládat (mění svoji hmotnost).
+		\item Zlomy nebo oblasti změny sklonu TG křivky naznačují probíhající proces spojený se změnou hmotnosti vzorku.
 	\end{itemize}
 	\end{itemize}
 	\vfill
@@ -101,10 +135,10 @@
 		\begin{column}{0.5\textwidth}
 	\vfill
 	\begin{itemize}
-	\item Diferenční Termická Analýza
-	\item Předchůdce DSC, jednodušší instrumentace
-	\item Umožňuje měřit tepelné změny vzorku během analýzy
-	\item Měříme rozdíl teploty kelímku se vzorkem a referenčního kelímku
+		\item Diferenční termická analýza
+		\item Předchůdce DSC, jednodušší instrumentace
+		\item Umožňuje měřit tepelné změny vzorku během analýzy
+		\item Měříme rozdíl teploty kelímku se vzorkem a referenčního kelímku
 	\end{itemize}
 	\vfill
 		\end{column}
@@ -118,6 +152,20 @@
 }
 
 \subsection{DSC}
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{exampleblock}{DSC měří teplo spotřebované nebo uvolněné vzorkem během zahřívání či chlazení.}
+		\begin{itemize}
+			\item tání
+			\item krystalizace
+			\item skelný přechod
+			\item chemické reakce
+		\end{itemize}
+	\end{exampleblock}
+	\vfill
+}
+
 \frame{
 	\frametitle{}
 	\vfill
@@ -178,6 +226,7 @@
 		\item \textbf{Dilatometrie} -- měření závislosti rozměrů vzorku na teplotě během definovaného teplotního programu.
 		\item \textbf{Tepelná expanze} -- u většiny materiálů dochází ke změně rozměrů během ohřevu nebo chlazení. Během ohřevu se rozměry zpravidla zvětšují a během ochlazování zmenšují.
 		\item Změnu rozměrů můžeme popsat pomocí součinitele teplotní délkové roztažnosti, \ce{$\alpha$}.
+		\item Pro malé teplotní intervaly lze délkovou roztažnost aproximovat vztahem:
 		\item $l\ =\ l_0(1+\alpha\Delta t)$
 	\end{itemize}
 	\vfill
@@ -215,7 +264,7 @@
 	\vfill
 }
 
-\subsection{Coupling TGA/IR}
+\subsection{Spojení TGA/IR}
 \frame{
 	\frametitle{}
 	\vfill
@@ -225,7 +274,7 @@
 	\end{itemize}
 	\begin{figure}
 		\adjincludegraphics[height=.5\textheight]{img/tg-irFoto.jpg}
-		\caption*{Coupling TG/IR. Netzsch STA 449C Jupiter-Bruker Tensor 27}
+		\caption*{Spojení TG/IR. Netzsch STA 449C Jupiter-Bruker Tensor 27}
 	\end{figure}
 	\vfill
 }
@@ -250,11 +299,17 @@
 	\item Farmacie a potravinářství - studium lyofilizačních a krystalizačních procesů
 	\item Materiálová chemie kovů - konstrukce fázových diagramů slitin
 	\item Geologie - identifikace přírodních materiálů
+	\item DSC a STA techniky lze využít i k \textbf{analýze potravin}.\footnote[frame]{\href{https://www.pragolab.cz/varime-s-termickou-analyzou}{Vaříme s termickou analýzou}}
+	\begin{itemize}
+		\item Lze stanovit obsah vody, tuků a proteinů v uzeninách.
+		\item Pomocí DSC lze i ověřovat původ a historií ohřívání/mražení potravin.
+		\item Užitečná je také charakterizace obalových fólií – jejich tepelná stabilita, např. při ohřevu potravin.
+	\end{itemize}
 	\end{itemize}
 	\vfill
 }
 
-\subsection{Analýza keramických materiálů}
+\subsubsection{Analýza keramických materiálů}
 \frame{
 	\frametitle{}
 	\vfill
