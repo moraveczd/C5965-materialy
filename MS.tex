@@ -60,11 +60,70 @@
 	\frametitle{}
 	\vfill
 	\begin{itemize}
-		\item Separační metoda.
-		\item Principem hmotnostní spektrometrie je ionizace vzorku a analýza vzniklých iontů na základě jejich chování v magnetickém poli.
+		\item Spektrometrická analytická metoda.
+		\item Principem hmotnostní spektrometrie je ionizace vzorku a následná separace iontů podle poměru hmotnosti a náboje (m/z).
 		\item Hmotnostní spektrum nejčastěji zobrazuje závislost intenzity signálu na poměru hmoty iontu a jeho náboje (\emph{m/z}).
 	\end{itemize}
-	\includegraphics[width=7cm]{img/acetone_ms.png}
+
+	\begin{figure}
+		\includegraphics[width=7cm]{img/acetone_ms.png}
+	\end{figure}
+	\vfill
+}
+
+\section{Proč je hmotnostní spektrometrie zajímavá pro restaurátory?}
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{columns}
+		\begin{column}{.5\textwidth}
+			\begin{itemize}
+				\item Malby
+				\begin{itemize}
+					\item identifikace pojiv
+					\item analýza barviv
+				\end{itemize}
+				\item Organické materiály
+				\begin{itemize}
+					\item vosky
+					\item oleje
+					\item pryskyřice
+				\end{itemize}
+				\item Historické předměty
+				\begin{itemize}
+					\item určování původu materiálů
+					\item sledování degradace
+				\end{itemize}
+				\item Archeologické nálezy
+				\begin{itemize}
+					\item zbytky organických látek
+					\item obsah nádob
+					\item izotopová analýza
+				\end{itemize}
+			\end{itemize}
+		\end{column}
+
+		\begin{column}{.6\textwidth}
+			\begin{itemize}
+				\item \textbf{Odběr vzorku}
+				\begin{itemize}
+					\item typicky jednotky až desítky mikrogramů
+					\item často postačí jediný mikroskopický fragment
+					\item metoda je minimálně destruktivní
+					\item často kombinována s GC nebo LC
+				\end{itemize}
+			\end{itemize}
+		\end{column}
+	\end{columns}
+	\vfill
+}
+
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{figure}
+		\includegraphics[width=\textwidth]{img/MS-KoRe.jpg}
+	\end{figure}
 	\vfill
 }
 
@@ -98,9 +157,10 @@
 	\item m/z - podíl hmotnosti iontu a jeho náboje.
 	\item Molekulový pík - pík s hmotnostní odpovídající hmotnosti molekuly (M).
 	\begin{itemize}
-		\item M+1
-		\item M+2
+		\item M+1 vzniká nejčastěji přítomností $^{13}$C
+		\item M+2 bývá typický zejména pro Cl a Br
 	\end{itemize}
+	\item Molekulový pík se často nachází v oblasti nejvyšších hodnot m/z, ale u některých ionizačních metod nebo při rozsáhlé fragmentaci může zcela chybět.
 	\item Základní pík - pík s nejvyšší intenzitou ve spektru.
 	\end{itemize}
 	\vfill
@@ -299,6 +359,23 @@
 \frame{
 	\frametitle{}
 	\vfill
+	\textbf{Co nám hmotnostní spektrum říká?}
+	\begin{itemize}
+		\item molekulová hmotnost látky
+		\item informace o složení molekuly
+		\item informace o struktuře
+		\item možnost identifikace pomocí databáze
+	\end{itemize}
+
+	\begin{figure}
+		\includegraphics[height=.5\textheight]{img/acetone_ms-text.png}
+	\end{figure}
+	\vfill
+}
+
+\frame{
+	\frametitle{}
+	\vfill
 	\begin{center}
 	\includegraphics[height=8cm]{img/acetone_ms.png}
 	\end{center}
@@ -312,7 +389,7 @@
 	\item Nalézt molekulový pík. Hledáme pík s nejvyšším poměrem m/z ve spektru.
 	\item Pokusit se o vytvoření molekulového vzorce. Užitečnou pomůckou jsou píky izotopologů.
 	\begin{itemize}
-	\item \textit{Izotopology} jsou izomery se stejnou strukturou, ale lišící se izotopickým složením, např. \ce{CHCl3} a \ce{CDCl3}.
+	\item \textit{Izotopology} jsou molekuly lišící se pouze izotopovým složením atomů, např. \ce{CHCl3} a \ce{CDCl3}.
 	\item Přírodní uhlík se skládá z izotopů $^{12}$C a $^{13}$C. Uhlíku $^{13}$C je 1,1 \%, tzn. že např. pro molekulu s pěti uhlíky bude intenzita píku M+1 rovna 6,6 \%.
 	\item Interpretaci usnadňuje přítomnost píků M+2, pocházejících např. z O, Si, S, Cl, Br nebo I.
 	\end{itemize}
@@ -327,7 +404,7 @@
 	\vfill
 	\begin{tabular}{|c|c|r@{,}l|c|r@{,}l|c|r@{,}l|}
 	\hline
-	\multirow{2}{*}{Prvek} & \multicolumn{3}{|c|}{M} & \multicolumn{3}{|c|}{M+1} & \multicolumn{3}{|c|}{M+2} \\
+	\multirow{2}{*}{Prvek} & \multicolumn{3}{c|}{M} & \multicolumn{3}{c|}{M+1} & \multicolumn{3}{c|}{M+2} \\
 	& \multicolumn{1}{c}{m/z} &  \multicolumn{2}{c|}{\%} & \multicolumn{1}{c}{ m/z} & \multicolumn{2}{c|}{\%}
 	& \multicolumn{1}{c}{ m/z} & \multicolumn{2}{c|}{\%} \\
 	\hline
@@ -347,7 +424,7 @@
 	\hline
 	S & 32 & 100 & 0 & 33 & 0 & 79 & 34 & 4 & 4 \\
 	\hline
-	Cl & 35 & 100 & 0 & \multicolumn{3}{c|}{} & 34 & 32 & 0 \\
+	Cl & 35 & 100 & 0 & \multicolumn{3}{c|}{} & 37 & 32 & 0 \\
 	\hline
 	Br & 79 & 100 & 0 & \multicolumn{3}{c|}{} & 81 & 97 & 3 \\
 	\hline
