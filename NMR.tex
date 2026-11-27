@@ -128,7 +128,7 @@
 	\frametitle{}
 	\vfill
 	\begin{itemize}
-	\item FT-NMR využívá k excitaci jaderných spinů radiofrekvenční pulsy.
+	\item FT-NMR využívá k excitaci jaderných spinů radiofrekvenční pulsy.\footnote[frame]{\href{https://commons.wikimedia.org/wiki/File:Nuclear_Magnetic_Resonance_(NMR)_basic_principles.webm}{Nuclear Magnetic Resonance (NMR) basic principles}}
 	\item Ty excitují všechna měřená jádra, např. protony, najednou.
 	\item Pulsy sklápí vektor magnetizace a způsobují jeho precesi.
 	\item Délka pulsů se pohybuje v řádu $\mu$s.
@@ -147,10 +147,10 @@
 	\item Změna je dána tzv. chemickým okolím pozorovaného jádra a nazývá se \emph{chemický posun}. Označuje se $\delta$ a je dán vztahem:
 	\end{itemize}
 	\begin{center}
-	$\delta = \frac{\nu - \nu_{TMS}}{\nu}$
+	$\delta = \frac{\nu - \nu_{TMS}}{\nu_0}$
 	\end{center}
 	\begin{itemize}
-	\item $\nu_{TMS}$ je rezonanční frekvence standardu, $\nu$ je rezonanční frekvence signálu.
+	\item $\nu_0$ je pracovní frekvence spektrometru, $\nu_{TMS}$ je rezonanční frekvence standardu, $\nu$ je rezonanční frekvence signálu.
 	\item Chemický posun je bezrozměrný, jelikož se jedná o velmi malé hodnoty, udává se v ppm.
 	\item Chemický posun je, na rozdíl od rezonanční frekvence, nezávislý na hodnotě vnějšího magnetického pole.
 	\end{itemize}
@@ -232,10 +232,10 @@ indexů, např. interakci mezi atomy vodíku v~ethanolu (přes tři vazby H-C-C-
 	\begin{itemize}
 		\item Štěpením signálů spektra je důležitou informací pro strukturní analýzu, zároveň ale zhoršuje poměr signál/šum.
 		\item Pro potlačení štěpení se používá tzv. decoupling, kdy kontinuálně ozařujeme dekaplovaná jádra. Tím dojde k potlačení štěpení.
-		\item Ztratíme ale informaci o kvantitativním složení vzorku, protože intenzita signálu v dekaplovaném spektru není úměrná koncentraci.
+		\item Ztratíme ale informaci o kvantitativním složení vzorku, protože intenzita signálu v běžném protonově dekaplovaném $^{13}$C NMR spektru nemusí být úměrná počtu jader ani koncentraci vlivem NOE a rozdílů v relaxaci.
 	\end{itemize}
 	\begin{figure}
-		\includegraphics[width=.45\textwidth]{img/APT_basic_pulse_sequence.png}
+		\includegraphics[width=.42\textwidth]{img/APT_basic_pulse_sequence.png}
 		\caption*{APT pulsní sekvence, využívá $^1$H decoupling.\footnote[frame]{Zdroj: \href{https://commons.wikimedia.org/wiki/File:APT_basic_pulse_sequence.svg}{Thypingvinen/Commons}}}
 	\end{figure}
 }
@@ -349,21 +349,6 @@ indexů, např. interakci mezi atomy vodíku v~ethanolu (přes tři vazby H-C-C-
 	\item Průtočné sondy
 	\item Nanosondy
 	\end{itemize}
-	\end{itemize}
-	\vfill
-}
-
-\frame{
-	\frametitle{}
-	\vfill
-	\begin{itemize}
-	\item Sondy se dále dělí podle počtu cívek. Citlivost cívek klesá se vzdálenosti od vzorku.
-	\begin{itemize}
-	\item Dvoukanálové - dvě cívky
-	\item Tříkanálové (triple resonance)
-	\end{itemize}
-	\item BB sondy mají vnitřní cívku určenou pro měření jader X a vnější pro měření $^1$H nebo $^1H$ decoupling. \emph{Inverzní sondy} mají uspořádání opačné a jsou vhodné pro snímání jader $^1$H jader, např. v 2D experimentech -- $^1$H-$^{13}$C HSQC.
-	\item Sondy také dělíme sondy podle velikosti NMR kyvety, pro které jsou konstruovány, nejčastěji 5 a 10~mm.
 	\end{itemize}
 	\vfill
 }
@@ -492,12 +477,45 @@ rozpouštědlem.
 	\vfill
 }
 
+\section{Co z NMR spektra zjistíme?}
+\frame{
+	\frametitle{}
+	\vfill
+	\begin{columns}
+		\begin{column}{.5\textwidth}
+			Z protonového spektra získáváme:
+			\begin{itemize}
+				\item počet různých typů vodíků,
+				\item jejich chemické okolí,
+				\item počet sousedních vodíků,
+				\item relativní zastoupení.
+			\end{itemize}
+		\end{column}
+
+		\begin{column}{.5\textwidth}
+			\begin{tabular}{|l|l|}
+				\hline
+				\textbf{Typ protonu} & $\delta$ [ppm] \\\hline
+				Alkyl & 0--2 \\\hline
+				\ce{CH2-X}, \ce{CH2-O}, \ce{CH2-N} & 2,5--4,5 \\\hline
+				Alkeny & 4,5--6,5 \\\hline
+				Aromatické & 6--8 \\\hline
+				Aldehydy & 9--10 \\\hline
+				R--COOH & 10,5--12 \\\hline
+			\end{tabular}
+		\end{column}
+	\end{columns}
+	\vfill
+}
+
 \section{Literatura}
 \frame{
 	\frametitle{}
 	\vfill
 	\begin{enumerate}
 	\item \url{http://chem.ch.huji.ac.il/nmr/}
+	\item \href{https://doi.org/10.1016/j.pnmrs.2011.11.001}{Nuclear Magnetic Resonance to characterize and monitor Cultural Heritage}
+	\item \href{https://doi.org/10.3390/magnetochemistry4010011}{Nuclear Magnetic Resonance, a Powerful Tool in Cultural Heritage}
 	\item H. Günther (2013). NMR Spectroscopy: Basic Principles, Concepts and Applications in Chemistry, ISBN 978-3527330003
 	\item J. Keeler (2005). Understanding NMR Spectroscopy. ISBN 978-0-470-01786-9.
 	\end{enumerate}
